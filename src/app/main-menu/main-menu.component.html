@@ -1,0 +1,21 @@
+<div id="fundo-da-tela">
+    <div id="fundo-menu">
+        <h1>Main menu</h1>
+        <button *ngIf="mostrarSeletorDeDificuldade === false" id="jogar" (click)="mudarMostrarSeletorDeDificuldade()">Jogar</button>
+        <button *ngIf="mostrarSeletorDeDificuldade === false" id="configuracoes">confgiurações</button>
+        <div id="seletorDeDificuldade" *ngIf="mostrarSeletorDeDificuldade">
+            <button (click)="app.mudarEtapa('campo')">
+                easy
+            </button>
+            <button (click)="app.mudarEtapa('campo')">
+                medium
+            </button>
+            <button (click)="app.mudarEtapa('campo')">
+                hard
+            </button>
+
+            <input [(ngModel)]="nome" type="text">
+            {{nome}}
+        </div>
+    </div>
+</div>

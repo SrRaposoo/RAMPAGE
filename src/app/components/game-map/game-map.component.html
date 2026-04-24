@@ -1,0 +1,17 @@
+<div class="game-container">
+
+    <!-- Container da Arena (Pixels) -->
+    <!-- Agora é apenas um retângulo com tamanho fixo onde andamos livremente -->
+    <div class="game-world" [ngStyle]="estiloContainer">
+
+        <!-- O Personagem -->
+        <div class="player" [ngStyle]="estiloJogador">
+            <img [src]="spriteAtual" alt="Player" class="player-sprite">
+        </div>
+
+    </div>
+
+    <div class="controls-hint">
+        <p>Posição: ({{posicaoX | number:'1.0-0'}}, {{posicaoY | number:'1.0-0'}})</p>
+    </div>
+</div>

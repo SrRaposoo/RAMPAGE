@@ -1,0 +1,16 @@
+
+
+<div class="game-container">
+
+    <div class="game-world" [ngStyle]="estiloContainer">
+        <div class="player" [ngStyle]="estiloJogador">
+
+            <img [src]="spriteAtual" alt="player" class="player-sprite">
+        </div>
+    </div>
+
+</div>
+
+<div class="controls-hint">
+    <p>Posição: ({{posicaoX | number:'1.0-0'}}, {{posicaoY | number:'1.0-0'}})</p>
+</div>

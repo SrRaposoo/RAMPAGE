@@ -1,0 +1,11 @@
+<app-main-menu *ngIf="etapa === 'menu'"></app-main-menu>
+<app-campo *ngIf="etapa === 'campo'"></app-campo>
+<app-game-map *ngIf="etapa === 'demo'"></app-game-map>
+
+<!-- Botão temporário para trocar de tela -->
+<div
+    style="position: fixed; bottom: 10px; right: 10px; z-index: 1000; background: white; padding: 10px; border: 1px solid black;">
+    <button (click)="mudarEtapa('menu')">Menu</button>
+    <button (click)="mudarEtapa('campo')">Campo Original</button>
+    <button (click)="mudarEtapa('demo')">Novo Componente (Demo)</button>
+</div>

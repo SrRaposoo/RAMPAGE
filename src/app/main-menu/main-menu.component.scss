@@ -1,0 +1,65 @@
+#fundo-da-tela{
+    width: 100vw;
+    height: 100vh;
+    background-color: #2e2e2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#fundo-menu{
+    background-color: #96b5c6;
+    width: 50vw;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 10px solid #8d9e9e;
+    
+}
+
+h1{
+    font-size: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #deebec;
+    position: absolute;
+    top: 0;
+    width: 100vw;
+    text-align: center;
+
+}
+
+
+#jogar{
+    color: red;
+}
+
+#configuracoes{
+    color: grey;
+}
+
+button{
+    text-transform: uppercase;
+    min-width: 60%;
+    height: 100px;
+    margin: 10px;
+    font-size: 30px;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+   
+}
+
+button:active{
+    transform: scale(0.9);
+}
+
+
+#seletorDeDificuldade{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
